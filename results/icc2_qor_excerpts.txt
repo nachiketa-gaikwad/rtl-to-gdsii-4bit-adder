@@ -1,0 +1,151 @@
+# Excerpts from the ICC2 session log, 24 Oct 2026 (ICC2 V-2023.12-SP5). Nothing edited; log line numbers shown.
+
+--- lines 3601,3699
+Report : qor
+Design : full_adder
+Version: V-2023.12-SP5
+Date   : Sat Oct 24 17:07:43 2026
+****************************************
+
+
+Scenario           'func::nom'
+Timing Path Group  '**in2reg_default**'
+----------------------------------------
+Levels of Logic:                      0
+Critical Path Length:              0.50
+Critical Path Slack:               0.06
+Critical Path Clk Period:          1.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func::nom'
+Timing Path Group  '**reg2out_default**'
+----------------------------------------
+Levels of Logic:                      0
+Critical Path Length:              0.08
+Critical Path Slack:               0.12
+Critical Path Clk Period:          1.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+----------------------------------------
+
+Scenario           'func::nom'
+Timing Path Group  'Clock'
+----------------------------------------
+Levels of Logic:                      4
+Critical Path Length:              0.28
+Critical Path Slack:               0.39
+Critical Path Clk Period:          1.00
+Total Negative Slack:              0.00
+No. of Violating Paths:               0
+Worst Hold Violation:              0.00
+Total Hold Violation:              0.00
+No. of Hold Violations:               0
+----------------------------------------
+
+
+Cell Count
+----------------------------------------
+Hierarchical Cell Count:              0
+Hierarchical Port Count:              0
+Leaf Cell Count:                     42
+Buf/Inv Cell Count:                   5
+Buf Cell Count:                       0
+Inv Cell Count:                       5
+Combinational Cell Count:            28
+   Single-bit Isolation Cell Count:                        0
+   Multi-bit Isolation Cell Count:                         0
+   Isolation Cell Banking Ratio:                           0.00%
+   Single-bit Level Shifter Cell Count:                    0
+   Multi-bit Level Shifter Cell Count:                     0
+   Level Shifter Cell Banking Ratio:                       0.00%
+   Single-bit ELS Cell Count:                              0
+   Multi-bit ELS Cell Count:                               0
+   ELS Cell Banking Ratio:                                 0.00%
+Sequential Cell Count:               14
+   Integrated Clock-Gating Cell Count:                     0
+   Sequential Macro Cell Count:                            0
+   Single-bit Sequential Cell Count:                       14
+   Multi-bit Sequential Cell Count:                        0
+   Sequential Cell Banking Ratio:                          0.00%
+   BitsPerflop:                                            1.00
+Macro Count:                          0
+----------------------------------------
+
+
+Area
+----------------------------------------
+Combinational Area:               67.35
+Noncombinational Area:            92.51
+Buf/Inv Area:                      6.35
+Total Buffer Area:                 0.00
+Total Inverter Area:               6.35
+Macro/Black Box Area:              0.00
+Net Area:                             0
+Net XLength:                     157.67
+Net YLength:                     175.58
+----------------------------------------
+Cell Area (netlist):                            159.86
+Cell Area (netlist and physical only):          159.86
+Net Length:                      333.25
+
+
+Design Rules
+----------------------------------------
+Total Number of Nets:                55
+Nets with Violations:                 9
+Max Trans Violations:                 9
+Max Cap Violations:                   0
+----------------------------------------
+
+1
+
+--- lines 12337,12349
+ Design (setup) WNS = 0.084955, TNS = 0.000000, NVP = 0
+ Design (hold) WNHS = 0.029118, TNHS = 0.000000, NHVP = 0
+
+    Scenario func::nom  WNS = 0.084955, TNS = 0.000000, NVP = 0
+    Scenario func::nom  WNHS = 0.029118, TNHS = 0.000000, NHVP = 0
+    Scenario func::nom
+       Path Group **reg2out_default**  WNS = 0.084955, TNS = 0.000000, NVP = 0
+       Path Group **in2reg_default**  WNS = 0.085555, TNS = 0.000000, NVP = 0
+       Path Group Clock  WNS = 0.371236, TNS = 0.000000, NVP = 0
+    Scenario func::nom
+       Path Group Clock  WNHS = 0.029118, TNHS = 0.000000, NHVP = 0
+---------------------------------------------------------------------------------------------
+CCD-QoR: Timing: WNS = 0.085, TNS = 0.000, NVP = 0, UNWEIGHTED_TNS = 0.000, WNHS = 0.029, TNHS = 0.000, NHVP = 0, UNWEIGHTED_TNHS = 0.000, R2R(wns=0.371236, tns=0.000000, nvp=0)
+
+--- lines 14352,14358
+Total number of nets = 57
+0 open nets, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = antenna checking not active
+
+--- lines 14974,14980
+Total number of nets = 57
+0 open nets, of which 0 are frozen
+Total number of excluded ports = 0 ports of 0 unplaced cells connected to 0 nets
+                                 0 ports without pins of 0 cells connected to 0 nets
+                                 0 ports of 0 cover cells connected to 0 non-pg nets
+Total number of DRCs = 0
+Total number of antenna violations = antenna checking not active
+
+--- lines 15120,15133
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+SCENARIO QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage
+    1   *   0.0000     0.0000   0.0000      0   0.0000     0.0000      0        9     2.2500        0  396789312
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+DESIGN QOR 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Scene  PG      WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV   MaxTranC  MaxCapV    Leakage         Area    InstCnt
+    *   *   0.0000     0.0000   0.0000      0   0.0000     0.0000      0        9     2.2500        0  396789312       161.64         44
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Route-opt final QoR Summary         WNS        TNS   R2RTNS    NSV      WHV        THV    NHV  MaxTrnV  MaxCapV    Leakage         Area    InstCnt
+Route-opt final QoR Summary      0.0000     0.0000   0.0000      0   0.0000     0.0000      0        9        0  396789312       161.64         44
